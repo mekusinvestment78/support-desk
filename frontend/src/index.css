@@ -186,9 +186,12 @@ padding: 10px 15px;
 border-radius: 5px;
 text-align: center;
 }
+
 .ticket-headings {
 font-weight: 700;
 }
+
+
 .status {
 background-color: #333;
 color: #fff;
@@ -199,6 +202,49 @@ border-radius: 10px;
 font-size: 16px;
 text-align: center;
 }
+
+.custom-modal{
+  width: 600px;
+  margin: auto;
+}
+
+@media screen and (max-width: 450px){
+  .ticket,
+.ticket-headings {
+gap: 10px;
+margin-bottom: 20px;
+padding: 5px 8px;
+border-radius: 5px;
+text-align: center;
+}
+
+.ticket-headings {
+font-weight: 700;
+}
+.status{
+  font-size: 8px;
+  padding: 0 10px;
+  width: 50px;
+}
+.btn-sm {
+padding: 3px 8px;
+font-size: 8px;
+}
+.btn {
+padding: 5px 10px;
+font-size: 16px,
+
+}
+
+.product-date{
+  font-size: 10px;
+}
+.custom-modal{
+  width: 300px;
+}
+}
+
+
 .status-new {
 background-color: green;
 color: #fff;
@@ -220,9 +266,16 @@ text-align: left;
 }
 .ticket-page h2 {
 display: flex;
+font-size: 15px;
 align-items: center;
 justify-content: space-between;
 }
+
+.ticket-page h3 {
+font-size: 15px;
+}
+
+
 .ticket-page .btn {
 margin-bottom: 30px;
 }
@@ -237,6 +290,10 @@ background-color: #f4f4f4;
 border: 1px #ccc solid;
 padding: 10px 15px;
 border-radius: 5px;
+}
+
+.ticket-desc p{
+  font-size: 14px;
 }
 .note {
 border: 1px solid #e6e6e6;
@@ -256,7 +313,7 @@ margin-bottom: 20px;
 }
 .note-date {
 position: absolute;
-top: 15px;
+top: 0;
 right: 10px;
 font-size: 14px;
 }

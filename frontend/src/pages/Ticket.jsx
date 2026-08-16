@@ -15,12 +15,12 @@ import { toast } from 'react-toastify'
 
 const customStyle = {
     content: {
-        width: '600px',
+        // width: '600px',
         top: '50%',
         left: '50%',
         right: 'auto',
         bottom: 'auto',
-        marginRight: '-50',
+        marginRight: '50%',
         transform: 'translate(-50%, -50%)',
         position: 'relative'
     },
@@ -110,6 +110,7 @@ const onNoteSubmit = (e) =>{
       onRequestClose={closeModal}
       style={customStyle}
       contentLabel='Add Note'
+      className="custom-modal"
       >
         <h2>Add Note</h2>
         <button className="btn-close" onClick={closeModal}>x</button>
