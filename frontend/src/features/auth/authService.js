@@ -1,9 +1,7 @@
 import axios from 'axios'
 
 
-const API_URL = process.env.REACT_APP_API_URL
-    ? `${process.env.REACT_APP_API_URL}/users`
-    : '/api/users'
+const API_URL = `${process.env.REACT_APP_API_URL}/users`
 
 //register user
 
