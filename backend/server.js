@@ -14,8 +14,10 @@ connectDB()
 app.listen(PORT, ()=> console.log(`server is running on port ${PORT}`))
 
 app.get('/', (req, res)=>{
-    res.send("welcome to backend api")
+    res.send("welcome to backend API")
 })
 
 app.use('/api/users', require('./routes/userRoutes'))
-app.use(errorHandler)
+app.use('/api/tickets', require('./routes/ticketRoutes'))
+
+app.use( errorHandler )
