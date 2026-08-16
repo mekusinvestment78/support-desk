@@ -1,6 +1,8 @@
 import axios from 'axios'
 
-const API_URL = '/api/tickets/'
+const API_URL = process.env.REACT_APP_API_URL
+    ? `${process.env.REACT_APP_API_URL}/tickets/`
+    : '/api/tickets/'
 
 const createTicket = async(ticketData, token) =>{
 const config = {
@@ -10,7 +12,7 @@ const config = {
 }
 
 const response = await axios.post(API_URL, ticketData, config)
-
+return response.data
 }
 
 const getTickets = async(token) =>{
