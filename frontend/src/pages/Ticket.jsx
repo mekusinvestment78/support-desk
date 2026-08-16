@@ -6,8 +6,8 @@ import { FaPlus } from 'react-icons/fa'
 import Modal from 'react-modal'
 import NoteItem from '../components/NoteItem'
 import { useSelector, useDispatch } from 'react-redux'
-import { getTicket, reset, closeTicket } from '../features/ticket/ticketSlice'
-import { getNotes, createNote, reset as noteReset } from '../features/note/noteSlice'
+import { getTicket, closeTicket } from '../features/ticket/ticketSlice'
+import { getNotes, createNote } from '../features/note/noteSlice'
 import Spinner from '../components/Spinner'
 import { toast } from 'react-toastify'
 
@@ -32,11 +32,11 @@ const Ticket = () => {
     const[modalIsOpen, setModalIsOpen] = useState(false)
     const[noteText, setNoteText] = useState('')
 
-    const {ticket, isError, isLoading, isSuccess, message} = useSelector((state)=>state.tickets)
+    const {ticket, isError, isLoading, message} = useSelector((state)=>state.tickets)
     const {notes, isLoading: noteIsLoading} = useSelector((state)=>state.notes)
 
     const dispatch = useDispatch()
-    const params = useParams()
+    // const params = useParams()
     const {id} = useParams()
     const navigate = useNavigate()
 

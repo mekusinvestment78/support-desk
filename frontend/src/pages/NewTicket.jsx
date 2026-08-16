@@ -11,8 +11,8 @@ const NewTicket = () => {
   const {user} = useSelector((state)=>state.auth)
   const {isError, isSuccess, isLoading, message} = useSelector((state)=>state.tickets)
 
-  const [name, setName] = useState(user.name)
-   const [email, setEmail] = useState(user.email)
+  const [name] = useState(user.name)
+   const [email] = useState(user.email)
      const [product, setProduct] = useState('iPhone')
       const [description, setDescription] = useState('')
    
